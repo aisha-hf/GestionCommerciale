@@ -51,7 +51,7 @@ input {
 button {
     width: 100%;
     padding: 12px;
-    background: #2563eb;
+    background-color: green;
     color: white;
     border: none;
     border-radius: 6px;
